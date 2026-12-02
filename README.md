@@ -1,17 +1,21 @@
 # Rolev.ai Job Search: MCP server
 
-Search current US job openings, read from employers' own career sites, from Claude, Claude Code, Cursor, VS Code
-or any MCP client that supports OAuth.
+Search current US job openings on [Rolev.ai](https://rolev.ai) — read directly from employers' own career sites — from
+Claude, Claude Code, Cursor, VS Code or any MCP client that supports OAuth. You can also browse live openings directly
+in the browser on [Search US Jobs](https://rolev.ai/jobs/search) or explore hiring employers on
+[Rolev.ai Companies](https://rolev.ai/companies).
 
 | | |
 |---|---|
+| Website | [https://rolev.ai](https://rolev.ai) · [Search US Jobs](https://rolev.ai/jobs/search) |
 | Endpoint | `https://rolev.ai/mcp` (Streamable HTTP) |
-| Sign-in | OAuth 2.1 with your Rolev.ai account (a free account is enough) |
+| Sign-in | OAuth 2.1 with your [Rolev.ai account](https://rolev.ai) (a free account is enough) |
 | Access | Read-only: searches and reads public job postings |
 | Registry name | `ai.rolev/job-search` |
 
 This repository holds the documentation and the [MCP Registry](https://registry.modelcontextprotocol.io) manifest
-([`server.json`](server.json)). Rolev.ai hosts the server itself, so there is nothing to install or run.
+([`server.json`](server.json)). [Rolev.ai](https://rolev.ai) hosts the server itself, so there is nothing to install or
+run.
 
 ## Tools
 
